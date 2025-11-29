@@ -1,7 +1,7 @@
 %global provider org.rncbc.qpwgraph
 
 Name:           qpwgraph
-Version:        0.9.6
+Version:        0.9.7
 Release:        1
 Summary:        PipeWire Graph Qt GUI Interface
 License:        GPLv2+
